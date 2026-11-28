@@ -1,0 +1,84 @@
+<DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>QuickBite - Food Delivery</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+      <link rel="stylesheet" href="style.css">
+      
+    </head>
+    <body>
+
+      <header>
+        <nav class="navbar">
+          <div class="logo">Quick<span>Bite</span></div>
+          <ul class="nav-links">
+            <li><a href="#"><i class="fa-solid fa-house"></i>Home</a></li>
+            <li><a href="#"><i class="fa-solid fa-utensils"></i>Menu</a></li>
+            <li><a href="#"><i class="fa-solid fa-circle-info"></i>About</a></li>
+            <li><a href="#"><i class="fa-solid fa-envelope"></i>Contact</a></li>
+          </ul>
+          <button class="cart-btn" id="cartBtn"><i class="fa-solid fa-cart-shopping"></i>Cart<span id="cartCount"> 0</span></button>
+
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-content">
+            <p class="tagline">FAST DELIVERY . FRESH FOOD</p>
+
+            <h1>Delicious Food,
+              <span>Delivered Fast.</span>
+            </h1>
+
+            <p class="description">Order your favourites meals and enjoy delicious food delivered right to your door.</p>
+            <button class="order-btn">Order Now <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+
+          <div class="hero-image img">
+            <img src="assets/Burger-img-using-css.jpg" alt="Delicious Burger">
+          </div>
+        </section>
+
+        <section class="menu-section">
+          <div class="menu-heading">
+            <p class="tagline">OUR MENU</p>
+            <h2>Exploer Our <span>Delicious Food</span></h2>
+            <p>Choose your favourite food and enjoy!</p>
+
+          </div>
+          <div class="food-container" id="foodContainer"></div>
+        </section>
+
+        <section class="cart-model" id="cartModel">
+          <div class="cart-content">
+            <div class="cart-header">
+              <h2><i class="fa-solid fa-cart-shopping"></i>Your Cart</h2>
+
+              <button type="button" id="cartClose">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <!--Selected Items-->
+            <div id="cartItems">
+              <p>Your Cart is empty</p>
+            </div>
+
+            <!--Total Price-->
+            <div class="cart-footer">
+              <h3>total: ₹<span class="cartTotal">0</span></h3>
+              <button class="checkout-btn">
+                Checkout
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <script src="script.js"></script>
+    </body>
+  </html>
+</DOCTYPE>
